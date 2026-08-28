@@ -1,0 +1,146 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container{
+    width: 80%;
+    margin: auto;
+    overflow: hidden;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px 0px;
+}
+.logo{
+    font-size: 30px;
+    font-weight: 700;
+}
+.logo span{
+    color: blueviolet;
+}
+.navlinks{
+    margin-left: -500px;
+}
+ul{
+    display: flex;
+    list-style: none;
+    gap: 2.5rem;
+}
+.navlinks ul li a{
+    text-decoration: none;
+    color: #978f8f
+}
+button{ 
+    color: #978f8f;
+    background: blueviolet;
+    padding: 8px 25px;
+    border-radius:10px ;
+    outline: none;
+    border: none;
+    cursor: pointer;
+}
+#home{
+
+}
+.hero{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 90vh;
+}
+.left{
+    width: 35%;
+}
+.left h2{
+    font-size: 2.8rem;
+}
+.left h2 span{
+    color: blueviolet;
+}
+.left h3{
+    font-size: 25px;
+    margin: 10px 0;
+}
+.left p{
+    color: #978f8f;
+    line-height: 1.5;
+    margin: 25px 0;
+}
+.left .first-btn{
+
+}
+.left .second-btn{
+    background: transparent;
+    border: 2px solid blueviolet;
+    margin-left: 30px;  
+    color: blueviolet; 
+}
+.left .first-btn:hover{
+    background: transparent;
+    border: 2px solid blueviolet;
+    transition: 1s;
+    color: blueviolet;
+}
+.left .second-btn:hover{
+    background: blueviolet;
+    transition: 1s;
+    color: #fff;
+}
+.right img{
+    width: 500px;
+    height: 500px;
+}
+.right img:hover{
+    transform:scale(1.05);
+    transition: 1s;
+
+}
+.icon{
+    display: none;
+}
+@media(max-width: 1300px){
+    nav{
+        flex-direction: column;
+        background:#716d5d;
+        display: none;
+    }
+    .navlinks{
+        margin: 30px 0;
+        text-align: center;
+    }
+    .navlinks ul li a{
+        color: #fff;
+    }
+    .button button{
+        display:none;
+    }
+    .logo{
+        display:none;
+    }
+    .icon{
+        float: right;
+        font-size: 25px;
+        margin: 25px 0;
+        cursor: pointer;
+    }
+}
+
+@media(max-width:1000px){
+    .hero{
+        flex-direction: column;
+        justify-content: center;
+        height: 150vh;
+    }
+    .left{
+        width:100%;
+        text-align: center;
+    }
+    .right{
+        margin: 30px 0;
+    }
+}
