@@ -1,9 +1,10 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio</title>
+    <title>Delight's Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -15,42 +16,181 @@
                 </div>
                 <div class="navlinks" id="navlinks">
                     <ul>
-                        <li><a href="#">Home</a></li>
-                        <li><a href="#">About</a></li>
-                        <li><a href="#">Skills</a></li>
-                        <li><a href="#">Projects</a></li>
-                        
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#contact">Contact</a></li>
                     </ul>
                 </div>
                 <div class="button">
-                    <button>Contact us</button>
+                    <a href="#contact">Contact Me</a>
                 </div>
-                <p id="hamburger">&#X2630</p>
+
+                <div id="hamburger">☰</div>
             </nav>
         </div>
     </header>
-
     <main>
         <section id="home">
             <div class="hero container">
+
                 <div class="left">
                     <h2>Hi, I'm <span>Delight Akinkurolere</span></h2>
                     <h3>Frontend Developer</h3>
-                    <p>I'm passionate about creating websites.
-                        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ipsam veritatis obcaecati corporis quaerat nobis voluptatibus, nihil maxime fugit. At odio enim aut rerum quas, temporibus delectus? Natus minima inventore velit.
+
+                    <p>
+                        I'm passionate about creating websites that are
+                        simple, attractive and easy to use. I enjoy turning
+                        ideas into websites and learning new things in web
+                        development.
                     </p>
-                    <button class="first-btn">Hire Me</button>
-                    <button class="second-btn">My Projects</button>
-
+                    <a href="#contact" class="first-btn">Hire Me</a>
+                    <a href="#projects" class="second-btn">My Projects</a>
                 </div>
+
                 <div class="right">
-                    <img src="1332d86f2a63d74ececd66a50af0bb44.jpg" alt="">
-                    
+                    <img src="1332d86f2a63d74ececd66a50af0bb44.jpg" alt="Delight">
                 </div>
-
             </div>
         </section>
+
+
+        <section id="about">
+            <div class="container">
+                <h2 class="title">About Me</h2>
+
+                <div class="about">
+                    <div class="about-text">
+                        <h3>About Me</h3>
+
+                        <p>
+                            My name is Delight Akinkurolere. I am a Computer
+                            Science student and a frontend developer who enjoys
+                            building websites.
+                        </p>
+
+                        <p>
+                            I have experience working with HTML, CSS,
+                            JavaScript and other programming languages. I am
+                            always interested in improving my skills and
+                            creating better projects.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="skills">
+            <div class="container">
+                <h2 class="title">My Skills</h2>
+
+                <div class="skills">
+                    <div class="skill">
+                        <h3>HTML</h3>
+                        <p>Creating the structure of websites.</p>
+                    </div>
+
+                    <div class="skill">
+                        <h3>CSS</h3>
+                        <p>Designing and styling websites.</p>
+                    </div>
+
+                    <div class="skill">
+                        <h3>JavaScript</h3>
+                        <p>Adding interaction and functionality.</p>
+                    </div>
+
+                    <div class="skill">
+                        <h3>Python</h3>
+                        <p>Writing programs and solving problems.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="projects">
+            <div class="container">
+                <h2 class="title">My Projects</h2>
+
+                <div class="projects">
+
+                    <div class="project">
+                        <div class="project-text">
+                            <h3>Restaurant Website</h3>
+                            <p>
+                                A responsive restaurant website with a menu,
+                                special offers and contact section.
+                            </p>
+                            <a href="#">View Project</a>
+                        </div>
+                    </div>
+
+                    <div class="project">
+                        <div class="project-text">
+                            <h3>Student Registration System</h3>
+                            <p>
+                                A simple project created to manage student
+                                registration information.
+                            </p>
+                            <a href="#">View Project</a>
+                        </div>
+                    </div>
+
+                    <div class="project">
+                        <div class="project-text">
+                            <h3>Portfolio Website</h3>
+                            <p>
+                                A personal portfolio website showing my
+                                skills, projects and contact information.
+                            </p>
+                            <a href="#">View Project</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <section id="contact">
+            <div class="container">
+                <h2 class="title">Contact Me</h2>
+
+                <div class="contact">
+
+                    <div class="contact-info">
+                        <h3>Let's Work Together</h3>
+
+                        <p>
+                            Have a project or idea you would like to discuss?
+                            Feel free to contact me.
+                        </p>
+
+                        <p><strong>Email:</strong> akinkuroleredelight@.com</p>
+                        <p><strong>Phone:</strong> 09030584990</p>
+                    </div>
+
+                    <div class="form">
+                        <form>
+                            <input type="text" placeholder="Your Name" required>
+                            <input type="email" placeholder="Your Email" required>
+                            <textarea placeholder="Write your message here..." required></textarea>
+                            <button type="submit">Send Message</button>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
     </main>
+
+    <footer>
+        <p>&copy; 2026 Delight's Portfolio. All Rights Reserved.</p>
+    </footer>
 
     <script src="script.js"></script>
 </body>
